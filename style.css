@@ -1,0 +1,59 @@
+
+.roboto-condensed 
+{
+  font-family: "Roboto Condensed", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200px;
+  font-style: normal;
+}
+
+body
+{
+    width: 200px;
+    font-family: "Roboto Condensed", sans-serif;
+    color: wheat;
+    margin: auto;
+    background-color: tomato;
+    text-align: justify;
+    margin: auto;
+    margin-bottom: 20px;
+    text-transform: lowercase;
+}
+
+h1
+{
+    font-size: 80px;
+}
+
+ul
+{
+    background-color: wheat;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin: auto;
+    font-style: italic;
+    color: tomato;
+}
+
+
+.main-content
+{
+    float: left;
+}
+
+.footer
+{
+    margin-top: 10px;
+    font-size: xx-small;
+}
+
+
+a:link 
+{
+  color: tomato;
+}
+
+a:visited 
+{
+  color: brown;
+}
